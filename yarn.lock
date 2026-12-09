@@ -5066,7 +5066,7 @@ __metadata:
     eslint-plugin-import: "npm:^2.32.0"
     jest: "npm:^27.5.1"
     jest-junit: "npm:^17"
-    projen: "npm:^0.105.15"
+    projen: "npm:^0.105.24"
     ts-jest: "npm:^27.1.5"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^4.9.5"
@@ -5098,9 +5098,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"projen@npm:^0.105.15":
-  version: 0.105.15
-  resolution: "projen@npm:0.105.15"
+"projen@npm:^0.105.24":
+  version: 0.105.24
+  resolution: "projen@npm:0.105.24"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     case: "npm:^1.6.3"
@@ -5122,7 +5122,7 @@ __metadata:
     constructs: ^10.5.0
   bin:
     projen: bin/projen
-  checksum: 10c0/3e2307f7d545066bab24b020b976e40290836ef3d56aa5b4031d4011555b50651cf169705e0173a8b954600fa70b4c5162f051f1b107e1745d4bf9da86843ba3
+  checksum: 10c0/6bf1203fdddbe79c4f4a398e3fb51dac89d6f707f68f18ea1bc5de6abd3c66e7fbd4c08e6e87f306d68c0614419398e24d060c608a7617b395437c9d90a63f27
   languageName: node
   linkType: hard
 
